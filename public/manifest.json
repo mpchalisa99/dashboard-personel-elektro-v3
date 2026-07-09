@@ -1,0 +1,15 @@
+{
+  "short_name": "Data Elektronika",
+  "name": "Dashboard Personel Elektronika TNI AU",
+  "icons": [
+    {
+      "src": "/logo.svg?v=14",
+      "type": "image/svg+xml",
+      "sizes": "192x192 512x512 any"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#ffffff",
+  "background_color": "#ffffff"
+}
